@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latinum Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <h1>Latinum Trainer 📚</h1>
+      <p>Учись анатомии на латинском</p>
+    </header>
+
+    <div class="controls">
+      <select id="category">
+        <option value="muscles">Мышцы</option>
+        <option value="bones">Кости</option>
+        <option value="nerves">Нервы</option>
+        <option value="skull">Череп</option>
+      </select>
+
+      <button id="newWord">Новое слово</button>
+    </div>
+
+    <div class="card">
+      <p id="latinWord">Нажми «Новое слово»</p>
+    </div>
+
+    <input id="answer" placeholder="Перевод на латинский..." />
+
+    <button id="check">Проверить</button>
+
+    <p id="result"></p>
+
+    <footer>
+      <button id="themeToggle">🌙 Тёмная тема</button>
+    </footer>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
